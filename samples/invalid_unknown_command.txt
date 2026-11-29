@@ -1,0 +1,3 @@
+RIGHT
+JUMP 1
+HALT

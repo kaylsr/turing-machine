@@ -1,0 +1,5 @@
+IF a GOTO erase
+HALT
+erase: WRITE _
+RIGHT
+HALT
