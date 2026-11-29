@@ -81,5 +81,5 @@ After HALTED, ERROR, or LIMIT REACHED, you must `reset` before `step` or `run` w
 ## Other files in the submission
 
 - Sample Program Files: `samples/` 
-- Test Record: `tests/[YOUR TEST FILE NAME]` 
+- Test Record: `tests/[TEST FILE NAME]` 
 - Design Explanation w AI-Assist Disclosures: `DESIGN.md`
