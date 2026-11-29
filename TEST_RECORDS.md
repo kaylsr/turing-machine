@@ -20,7 +20,7 @@ Fill in **Actual outcome** and **Pass/Fail** after running each test on your sim
 | T10 | Looping program reaches the step limit | infinite_loop.txt | (empty) | 10 | LIMIT REACHED, 10 steps, head = 0 | | |
 | T11 | Falling past the final instruction is a runtime ERROR; tape, head and steps are kept | fall_off_end.txt | (empty) | default | ERROR, 2 steps, head = 1, cell 0 blank, cell 1 = `X` | | |
 | T12 | HALT exactly on the last permitted step | append_one.txt | (empty) | 3 | HALTED (not LIMIT REACHED), 3 steps, cell 0 = `1` | | |
-| T13 | One step short of T12 | append_one.txt | (empty) | 2 | LIMIT REACHED, 2 steps, cell 0 still blank | | |
+| T13 | One step short of T12 | append_one.txt | (empty) | 2 | LIMIT REACHED, 2 steps, cell 0 = `1` (WRITE already ran; HALT did not) | | |
 
 ## B. Step, Run and Reset tests (manual)
 
