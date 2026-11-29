@@ -64,7 +64,7 @@ public class Parser{
 
                 case GOTO -> {
                     if(remaining != 1){
-                        throw new ProgramException(lineNumber, "GOTO expects 1 label argument, got '" + remaining + ".");
+                        throw new ProgramException(lineNumber, "GOTO expects 1 label argument, got " + remaining + ".");
                     }
                     target = tokens[idx];
                     if(!isValidLabel(target)){
@@ -74,7 +74,7 @@ public class Parser{
 
                 case IF -> {
                     if(remaining != 3){
-                        throw new ProgramException(lineNumber, "IF expects 3 tokens (<symbol> GOTO <label>), got '" + remaining + "'.");
+                        throw new ProgramException(lineNumber, "IF expects 3 tokens (<symbol> GOTO <label>), got " + remaining + ".");
                     }
                     String symToken = tokens[idx];
                     if(symToken.length() != 1){

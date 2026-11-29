@@ -167,7 +167,7 @@ public class Main {
         System.out.println("Steps: " + machine.getSteps());
         System.out.println("Status: " + formatStatus(machine.getStatus()));
 
-        if (machine.getStatus() == Status.ERROR && !machine.getStatusMessage().isEmpty()) {
+        if ((machine.getStatus() == Status.ERROR || machine.getStatus() == Status.LIMIT_REACHED) && !machine.getStatusMessage().isEmpty()) {
             System.out.println("Reason: " + machine.getStatusMessage());
         }
     }

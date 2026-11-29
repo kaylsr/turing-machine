@@ -104,7 +104,7 @@ public class Machine {
 
         if (status == Status.READY && steps >= stepLimit){
             status = Status.LIMIT_REACHED;
-            statusMessage = "Step limit reached.";
+            statusMessage = "Step limit reached (Execution cut off; Does NOT prove the program never halts).";
         }
 
         return status == Status.READY;
