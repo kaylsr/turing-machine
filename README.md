@@ -86,3 +86,4 @@ After HALTED, ERROR, or LIMIT REACHED, you must `reset` before `step` or `run` w
 - Sample Program Files: `samples/` 
 - Test Record: `TEST_RECORDS.md`
 - Design Explanation w AI-Assist Disclosures: `DESIGN.md`
+- Automated tests: `src/TestRunner.java`. (After compiling, run from the project root: java -cp bin TestRunner samples)
