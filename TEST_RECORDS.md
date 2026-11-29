@@ -1,14 +1,10 @@
 # Test Record - Command Based Turing Tape Simulator
 
-Program files are in the `Sample_Program_Files` folder.
-Fill in **Actual outcome** and **Pass/Fail** after running each test on your simulator.
-"Default limit" means 10,000 steps.
-
 ## A. Execution tests
 
 | ID | What it tests | Program file | Input | Step limit | Expected outcome | Actual outcome | Pass/Fail |
 |----|---------------|--------------|-------|-----------|------------------|----------------|-----------|
-| T01 | Example program; IF true and false; forward and backward jump; RIGHT, WRITE, GOTO, HALT; moving right beyond the input | append_one.txt | `101` | default | HALTED, 12 steps, cells 0-3 = `1011`, head = 3 | | |
+| T01 | Example program; IF true and false; forward and backward jump; RIGHT, WRITE, GOTO, HALT; moving right beyond the input | append_one.txt | `101` | default | HALTED, 12 steps, cells 0-3 = `1011`, head = 3 | HALTED, 12 steps, 1011 | PASS |
 | T02 | Example program with explicitly empty input; untouched cell read as blank | append_one.txt | (empty) | default | HALTED, 3 steps, cell 0 = `1`, head = 0 | | |
 | T03 | Immediate HALT; tape and head unchanged | halt_now.txt | `abc` | default | HALTED, 1 step, tape = `abc`, head = 0 | | |
 | T04 | LEFT moves one cell left; WRITE replaces a symbol | left_move.txt | `xyz` | default | HALTED, 5 steps, tape = `xQz`, head = 1 | | |
@@ -51,7 +47,7 @@ Expected for every test: a validation error that shows the source line number an
 
 ## D. Input tape and step limit tests
 
-Use `append_one.txt` for all of these.
+Used `append_one.txt` for all of these.
 
 | ID | What it tests | Input | Step limit | Expected outcome | Actual outcome | Pass/Fail |
 |----|---------------|-------|-----------|------------------|----------------|-----------|
