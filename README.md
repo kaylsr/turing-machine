@@ -11,26 +11,28 @@ Java 14 or newer
 None. Only the standard Java library is used.
 
 ## Setup and run
-All `.java` files are in one folder. Compile:
+All `.java` files are in the `src/` folder. Run these commands from the project root folder.
+
+Compile:
 
 ```bash
-javac *.java
+javac -d bin src/*.java
 ```
 
 Run with prompts:
 ```bash
-java Main
+java -cp bin Main
 ```
 
 Or run with arguments:
 ```bash
-java Main <program_file> <input_tape> [step_limit]
+java -cp bin Main <program_file> <input_tape> [step_limit]
 ```
 
 Examples:
 ```bash
-java Main samples/append1.txt 101       # input 101, default limit 10000
-java Main samples/append1.txt "" 5      # empty input, step limit 5
+java -cp bin Main samples/append_one.txt 101       # input 101, default limit 10000
+java -cp bin Main samples/append_one.txt "" 5      # empty input, step limit 5
 ```
 
 If the folder path has spaces, put it in quotes.
@@ -77,9 +79,10 @@ After HALTED, ERROR, or LIMIT REACHED, you must `reset` before `step` or `run` w
 - To change the program, input, or step limit, restart the simulator. `reset` keeps them the same.
 - `run` shows only the final configuration, not each step.
 - A very wide display appears if the head moves far to the right.
+- A label must be followed by a space before the instruction (`scan: RIGHT`, not `scan:RIGHT`).
 
 ## Other files in the submission
 
 - Sample Program Files: `samples/` 
-- Test Record: `tests/[TEST FILE NAME]` 
+- Test Record: `TEST_RECORDS.md`
 - Design Explanation w AI-Assist Disclosures: `DESIGN.md`
