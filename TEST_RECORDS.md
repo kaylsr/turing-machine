@@ -1,9 +1,5 @@
 # Test Record - Command Based Turing Tape Simulator
 
-Program files are in the `Sample_Program_Files` folder.
-Fill in **Actual outcome** and **Pass/Fail** after running each test on your simulator.
-"Default limit" means 10,000 steps.
-
 ## A. Execution tests
 
 | ID | What it tests | Program file | Input | Step limit | Expected outcome | Actual outcome | Pass/Fail |
@@ -51,7 +47,7 @@ Expected for every test: a validation error that shows the source line number an
 
 ## D. Input tape and step limit tests
 
-Use `append_one.txt` for all of these.
+Used `append_one.txt` for all of these.
 
 | ID | What it tests | Input | Step limit | Expected outcome | Actual outcome | Pass/Fail |
 |----|---------------|-------|-----------|------------------|----------------|-----------|
