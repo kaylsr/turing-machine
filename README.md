@@ -5,7 +5,7 @@ Automata Theory and Formal Languages (CSCC15) | Author: Kayla Roa
 A command-line simulator that reads a small assembly-like program and runs it on a Turing-style tape. The interpreter is written from scratch in Java, with no outside Turing machine engine and no code generation.
 
 ## Language and version
-Java 14 or newer
+Java 14 or newer. Tested on OpenJDK 25.0.4 (Temurin).
 
 ## Offline dependencies
 None. Only the standard Java library is used.
