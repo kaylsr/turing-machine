@@ -90,7 +90,7 @@ After that, `Main` loops on the commands `step`, `run`, `reset`, and `quit`. If 
 | Purpose | Affected components |
 |---------|---------------------|
 | Explained the project requirements and helped plan the approach (which classes to make, how to split parsing from execution) | Overall design |
-| Helped find and fix errors (compile errors, wrong output) | [e.g. `Main.java`, `Machine.java`, `Parser.java`] |
-| Helped write and check test cases | `TestRunner.java`, `TEST_RECORDS.md`, `samples/` |
-| Helped draft and format documents | `README.md`, `DESIGN.md` |
+| Helped find and fix errors (compile errors, wrong output) | Main.java, Machine.java, Parser.java |
+| Helped write and check test cases | TestRunner.java, TEST_RECORDS.md, samples/ |
+| Helped draft and format documents | README.md, DESIGN.md |
 | Helped me review and study the code | All source files |
