@@ -83,7 +83,7 @@ After that, `Main` loops on the commands `step`, `run`, `reset`, and `quit`. If 
 
 ## 6. AI-assistance disclosure
 
-**Tool:** Claude (Anthropic), used through the chat interface during development (about Nov 26 - Dec 4, 2026).
+**Tool:** Claude (Anthropic)
 
 **Purpose and affected components:**
 
