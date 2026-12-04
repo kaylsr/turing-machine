@@ -22,7 +22,7 @@
 
 | ID | What it tests | Program file | Input | How to test | Expected outcome | Actual outcome | Pass/Fail |
 |----|---------------|--------------|-------|-------------|------------------|----------------|-----------|
-| T14 | Step and Run give the same final configuration | append_one.txt | `101` | Load, press Step 12 times. Reset. Load again and press Run. | Both ways: HALTED, 12 steps, tape = `1011`, head = 3 | Step 12 times: HALTED, 12 steps, 1011, head 3 | PASS |
+| T14 | Step and Run give the same final configuration | append_one.txt | `101` | Load, press Step 12 times. Reset. Load again and press Run. | Both ways: HALTED, 12 steps, tape = `1011`, head = 3 | Step 12 times: HALTED, 12 steps, 1011, head 3. Run: HALTED, 12 steps, 1011, head 3. Both final states are identical. | PASS |
 | T15 | Reset after execution | append_one.txt | `101` | Run to HALT, then Reset. | Tape = `101`, head = 0, next instruction = first instruction, steps = 0 | After Reset: 101, head 0, next scan: IF _ GOTO append, steps 0, Ready | PASS |
 | T16 | Step after terminal status needs Reset | append_one.txt | `101` | Run to HALT, then Step. | Step is refused; configuration unchanged | Status is HALTED. Use 'reset' before stepping again. (nothing changed) | PASS |
 | T17 | Run after terminal status needs Reset | append_one.txt | `101` | Run to HALT, then Run. | Run is refused; configuration unchanged | Status is HALTED. Use 'reset' before running again. (nothing changed) | PASS |
