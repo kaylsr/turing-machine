@@ -83,10 +83,14 @@ After that, `Main` loops on the commands `step`, `run`, `reset`, and `quit`. If 
 
 ## 6. AI-assistance disclosure
 
-**Tool:** Claude (Anthropic).
+**Tool:** Claude (Anthropic), used through the chat interface during development (about Nov 26 - Dec 4, 2026).
 
-**Purpose and affected parts:**
-- Explaining the project requirements and planning approach.
-- Help pinpoint errors and test if program is running smoothly.
-- Help draft and format: `README.md`, `DESIGN.md`.
-- Help review and study code.
+**Purpose and affected components:**
+
+| Purpose | Affected components |
+|---------|---------------------|
+| Explained the project requirements and helped plan the approach (which classes to make, how to split parsing from execution) | Overall design |
+| Helped find and fix errors (compile errors, wrong output) | [e.g. `Main.java`, `Machine.java`, `Parser.java`] |
+| Helped write and check test cases | `TestRunner.java`, `TEST_RECORDS.md`, `samples/` |
+| Helped draft and format documents | `README.md`, `DESIGN.md` |
+| Helped me review and study the code | All source files |
